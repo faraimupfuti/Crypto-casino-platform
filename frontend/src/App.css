@@ -1,0 +1,274 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #2196F3;
+  --secondary-color: #FF9800;
+  --success-color: #4CAF50;
+  --danger-color: #F44336;
+  --warning-color: #FFC107;
+  --dark-bg: #1a1a2e;
+  --card-bg: #16213e;
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  --border-color: #333;
+  --green: #4CAF50;
+  --red: #F44336;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+.App {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.app-header {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  background: linear-gradient(45deg, #FFD700, #FFA500);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.connection-status {
+  font-size: 0.9rem;
+}
+
+.connected {
+  color: var(--success-color);
+}
+
+.disconnected {
+  color: var(--danger-color);
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.main-nav a {
+  flex: 1;
+  padding: 15px;
+  text-align: center;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.main-nav a:hover {
+  background: var(--primary-color);
+  border-color: #FFD700;
+  transform: translateY(-2px);
+}
+
+/* Wallet Section */
+.wallet-section {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.wallet-controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.currency-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.currency-selector select {
+  padding: 8px 15px;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.wallet-balance {
+  font-size: 1.2rem;
+  padding: 10px 20px;
+  background: var(--dark-bg);
+  border-radius: 5px;
+}
+
+.wallet-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-wallet {
+  background: var(--primary-color);
+  color: white;
+}
+
+.btn-deposit {
+  background: var(--success-color);
+  color: white;
+}
+
+.btn-withdraw {
+  background: var(--warning-color);
+  color: var(--dark-bg);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.wallet-addresses {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.addresses {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.address-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  background: var(--dark-bg);
+  border-radius: 5px;
+}
+
+.address-item code {
+  flex: 1;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Game Container */
+.game-container {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Balance Display */
+.balance-display {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: var(--dark-bg);
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.app-footer {
+  margin-top: 40px;
+  padding: 30px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.provably-fair-info {
+  margin-bottom: 20px;
+}
+
+.provably-fair-info h4 {
+  color: var(--success-color);
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.footer-links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--primary-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .wallet-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .wallet-actions {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .main-nav {
+    flex-direction: column;
+  }
+
+  .balance-display {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

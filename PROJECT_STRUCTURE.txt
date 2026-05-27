@@ -1,0 +1,11 @@
+.
+./src
+./src/services
+./src/{config,models,controllers,services,games,middleware,utils,routes}
+./src/utils
+./src/games
+./src/routes
+./frontend
+./frontend/src
+./frontend/src/components
+./node_modules

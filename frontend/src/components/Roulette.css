@@ -1,0 +1,331 @@
+.roulette-game {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.variant-selector {
+  display: flex;
+  gap: 10px;
+}
+
+.variant-selector button {
+  padding: 8px 20px;
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  border: 2px solid var(--border-color);
+}
+
+.variant-selector button.active {
+  background: var(--primary-color);
+  border-color: #FFD700;
+}
+
+/* Chip Selector */
+.chip-selector {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.chips {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 3px solid #FFD700;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.chip-1 { background: #FFFFFF; color: #000; }
+.chip-5 { background: #FF5252; color: #FFF; }
+.chip-10 { background: #2196F3; color: #FFF; }
+.chip-25 { background: #4CAF50; color: #FFF; }
+.chip-50 { background: #FF9800; color: #FFF; }
+.chip-100 { background: #9C27B0; color: #FFF; }
+.chip-500 { background: #FFD700; color: #000; }
+
+.chip.selected {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+/* Wheel Animation */
+.wheel-container {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.roulette-wheel {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #FFD700 0%, #FFA500 50%, #333 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+.wheel-center {
+  font-size: 3rem;
+}
+
+/* Result Display */
+.result-display {
+  background: var(--dark-bg);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 20px 0;
+  border: 2px solid #FFD700;
+}
+
+.result-number {
+  font-size: 4rem;
+  font-weight: bold;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.result-number.red {
+  background: #F44336;
+  color: white;
+}
+
+.result-number.black {
+  background: #000;
+  color: white;
+  border: 3px solid #FFD700;
+}
+
+.result-number.green {
+  background: #4CAF50;
+  color: white;
+}
+
+.result-info p {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+/* Betting Board */
+.betting-board {
+  margin: 30px 0;
+}
+
+.zero-section {
+  margin-bottom: 10px;
+}
+
+.number-grid {
+  display: grid;
+  gap: 2px;
+}
+
+.main-numbers {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2px;
+}
+
+.number-btn {
+  aspect-ratio: 1;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 50px;
+}
+
+.number-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+.number-btn.red {
+  background: #F44336;
+  color: white;
+}
+
+.number-btn.black {
+  background: #000;
+  color: white;
+}
+
+.number-btn.green {
+  background: #4CAF50;
+  color: white;
+  grid-column: span 12;
+}
+
+/* Outside Bets */
+.outside-bets {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.outside-bets button {
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  border: 2px solid var(--border-color);
+}
+
+.outside-bets button.red-bet {
+  background: #F44336;
+  color: white;
+}
+
+.outside-bets button.black-bet {
+  background: #000;
+  color: white;
+}
+
+.outside-bets button:hover {
+  border-color: #FFD700;
+}
+
+/* Dozen Bets */
+.dozen-bets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.dozen-bets button {
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  border: 2px solid var(--border-color);
+}
+
+/* Active Bets */
+.active-bets {
+  background: var(--dark-bg);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.bet-item {
+  padding: 8px;
+  background: var(--card-bg);
+  margin: 5px 0;
+  border-radius: 4px;
+}
+
+/* History */
+.history {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.history-numbers {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.history-num {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.history-num.red {
+  background: #F44336;
+  color: white;
+}
+
+.history-num.black {
+  background: #000;
+  color: white;
+}
+
+.history-num.green {
+  background: #4CAF50;
+  color: white;
+}
+
+/* Control Buttons */
+.game-controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.btn-clear {
+  padding: 15px 40px;
+  background: var(--danger-color);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.btn-spin {
+  padding: 15px 60px;
+  background: var(--success-color);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(76, 175, 80, 0.5); }
+  50% { box-shadow: 0 0 40px rgba(76, 175, 80, 0.8); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-numbers {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .outside-bets {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .number-btn {
+    min-height: 40px;
+    font-size: 0.9rem;
+  }
+}
